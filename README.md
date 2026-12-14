@@ -28,7 +28,7 @@ Download **`project.zip`** from the [latest release](https://github.com/squarecl
 1. Open the [Square Cloud upload page](https://squarecloud.app/en/dashboard/new).
 2. Select the **zip** option and send the `project.zip` you downloaded.
 3. Select **Web Publication**. Keep the suggested subdomain or choose your own, for example `my-n8n`. Your N8N will be at `https://my-n8n.squareweb.app`.
-4. Open **Advanced configuration** and check `N8N_HOST`, `WEBHOOK_URL` and `N8N_EDITOR_BASE_URL`: they must name the same subdomain, for example `my-n8n.squareweb.app` and `https://my-n8n.squareweb.app/`. The dashboard fills them with your subdomain, also when you change it, unless you edited them by hand. Deploying another way (like the CLI)? Replace `{random-hash}-n8n` in all three with your subdomain.
+4. Open **Advanced configuration** and check `N8N_HOST`, `N8N_WEBHOOK_URL` and `N8N_EDITOR_BASE_URL`: they must name the same subdomain, for example `my-n8n.squareweb.app` and `https://my-n8n.squareweb.app/`. The dashboard fills them with your subdomain, also when you change it, unless you edited them by hand. Deploying another way (like the CLI)? Replace `{random-hash}-n8n` in all three with your subdomain.
 5. Click **Deploy** and wait about 2 minutes while N8N installs.
 
 ![Uploading a project to Square Cloud](https://cdn.squarecloud.app/docs/articles/dashboard/uploading.gif)
